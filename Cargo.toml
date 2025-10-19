@@ -1,0 +1,16 @@
+[package]
+name = "vulkan"
+version = "0.1.0"
+edition = "2021"
+
+# See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
+
+[dependencies]
+cgmath = "0.18"
+vulkano = "0.35.1"
+anyhow = "1.0.98"
+log = "0.4.27"
+winit = "0.30.11"
+
+[profile.dev]
+opt-level = 1 
